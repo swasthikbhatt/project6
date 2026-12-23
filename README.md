@@ -1,2 +1,1 @@
-# project6
-Spring Boot Project6
+# 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝟔
